@@ -1,5 +1,10 @@
 # Changelog
 
+## [v0.23.13](https://github.com/k1LoW/tcpdp/compare/v0.23.12...v0.23.13) - 2027-01-01
+
+### Other Changes
+- Bump golang.org/x/text from 0.3.8 to 0.39.0 by @dependabot[bot] in https://github.com/k1LoW/tcpdp/pull/129
+
 ## [v0.23.12](https://github.com/k1LoW/tcpdp/compare/v0.23.11...v0.23.12) - 2026-11-18
 
 ### Other Changes
